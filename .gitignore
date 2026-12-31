@@ -1,0 +1,15 @@
+node_modules/
+.env*
+!.env.example
+.DS_Store
+*.exe
+*.sql
+*.sqlite*
+*.db
+*.pem
+*.key
+*.p12
+coverage/
+/fronte/dist/
+/frontea/dist/
+/frontep/dist/
